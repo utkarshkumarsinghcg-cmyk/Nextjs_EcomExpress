@@ -1,0 +1,299 @@
+[
+  {
+    "name": "Apex Pro X1 Smartphone",
+    "description": "6.7-inch LTPO AMOLED display with 120Hz adaptive refresh rate, flagship octa-core processor, triple 50MP pro camera array, and all-day 5000mAh battery with fast wireless charging.",
+    "price": 899,
+    "stock": 28,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "ApexTech",
+    "images": [
+      "/images/products/apex-pro-x1.jpg"
+    ],
+    "variants": [
+      "Obsidian Black / 256GB",
+      "Glacier Silver / 256GB",
+      "Titanium Blue / 512GB"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Nova Lite 5G Phone",
+    "description": "Lightweight 6.3-inch OLED smartphone engineered for everyday speed, crisp portrait photography, dual-SIM 5G connectivity, and water-resistant matte glass finish.",
+    "price": 549,
+    "stock": 42,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "NovaMobile",
+    "images": [
+      "/images/products/nova-lite-5g.jpg"
+    ],
+    "variants": [
+      "Midnight Ink / 128GB",
+      "Sage Green / 128GB",
+      "Pearl White / 256GB"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Soniq Studio ANC Headphones",
+    "description": "Over-ear wireless headphones with hybrid active noise cancellation, 40mm custom planar drivers, spatial audio support, and 45 hours of continuous playback.",
+    "price": 329,
+    "stock": 35,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "Soniq",
+    "images": [
+      "/images/products/soniq-studio-anc.jpg"
+    ],
+    "variants": [
+      "Matte Slate",
+      "Sandstone Beige",
+      "Deep Navy"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Soniq Pulse Wireless Earbuds",
+    "description": "Pocket-sized true wireless earbuds with adaptive transparency mode, dual-device Bluetooth multipoint, IPX5 sweat resistance, and wireless charging case.",
+    "price": 179,
+    "stock": 54,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "Soniq",
+    "images": [
+      "/images/products/soniq-pulse-buds.jpg"
+    ],
+    "variants": [
+      "Graphite",
+      "Frost White"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "ZenithBook Air 14 Ultrabook",
+    "description": "CNC-milled aluminum 14-inch laptop with 2.8K anti-glare display, 16GB unified memory, 512GB NVMe SSD, backlit tactile keyboard, and silent fanless thermal design.",
+    "price": 1249,
+    "stock": 14,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Zenith",
+    "images": [
+      "/images/products/zenithbook-air-14.jpg"
+    ],
+    "variants": [
+      "Space Gray / 16GB / 512GB",
+      "Silver / 32GB / 1TB"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Zenith Workstation Pro 16",
+    "description": "High-performance 16-inch creator laptop built for 3D rendering, compiling large codebases, and color-accurate editing with dual Thunderbolt ports and SDXC card reader.",
+    "price": 1899,
+    "stock": 4,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Zenith",
+    "images": [
+      "/images/products/zenith-pro-16.jpg"
+    ],
+    "variants": [
+      "Anodized Charcoal / 32GB / 1TB",
+      "Anodized Charcoal / 64GB / 2TB"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Strider Cloud Knit Sneakers",
+    "description": "Breathable engineered-knit running shoes with nitrogen-infused midsole cushioning, anatomical heel collar, and high-grip carbon rubber outsole.",
+    "price": 145,
+    "stock": 60,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "Strider",
+    "images": [
+      "/images/products/strider-cloud-sneakers.jpg"
+    ],
+    "variants": [
+      "Cloud White / US 9",
+      "Cloud White / US 10",
+      "Charcoal / US 10",
+      "Cobalt / US 11"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Vanguard Heritage Chelsea Boots",
+    "description": "Full-grain vegetable-tanned leather boots with Goodyear welted construction, cushioned cork footbed, and weather-sealed elastic side gussets.",
+    "price": 235,
+    "stock": 18,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "Vanguard",
+    "images": [
+      "/images/products/vanguard-chelsea-boots.jpg"
+    ],
+    "variants": [
+      "Espresso Brown / US 9",
+      "Espresso Brown / US 10",
+      "Jet Black / US 10"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Nordic Merino Crew Sweater",
+    "description": "Extra-fine 100% Australian merino wool knit sweater with temperature-regulating weave, ribbed cuffs, and tailored modern silhouette.",
+    "price": 119,
+    "stock": 33,
+    "category": "fashion",
+    "subCategory": "apparel",
+    "brand": "NordicWear",
+    "images": [
+      "/images/products/nordic-merino-sweater.jpg"
+    ],
+    "variants": [
+      "Oatmeal / M",
+      "Oatmeal / L",
+      "Forest Olive / M",
+      "Charcoal / L"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "RidgeLine 3L Storm Jacket",
+    "description": "Three-layer waterproof breathable shell jacket with taped seams, storm-hood visor, underarm vents, and recycled ripstop outer fabric.",
+    "price": 265,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "apparel",
+    "brand": "RidgeLine",
+    "images": [
+      "/images/products/ridgeline-storm-jacket.svg"
+    ],
+    "variants": [
+      "Slate Blue / M",
+      "Slate Blue / L",
+      "Rust Clay / L"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Vanguard Slim Bifold Wallet",
+    "description": "Hand-stitched Italian full-grain leather bifold wallet with RFID-shielded lining, 6 quick-access card slots, and flat currency compartment.",
+    "price": 75,
+    "stock": 47,
+    "category": "fashion",
+    "subCategory": "accessories",
+    "brand": "Vanguard",
+    "images": [
+      "/images/products/vanguard-leather-wallet.jpg"
+    ],
+    "variants": [
+      "Cognac Tan",
+      "Obsidian Black"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Solstice Polarized Sunglasses",
+    "description": "Handcrafted bio-acetate frames paired with scratch-resistant polarized mineral glass lenses offering 100% UVA/UVB protection.",
+    "price": 159,
+    "stock": 25,
+    "category": "fashion",
+    "subCategory": "accessories",
+    "brand": "Solstice",
+    "images": [
+      "/images/products/solstice-sunglasses.jpg"
+    ],
+    "variants": [
+      "Tortoise / Green Lens",
+      "Matte Black / Smoke Lens"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Lumina Arc Task Desk Lamp",
+    "description": "Precision counterbalanced aluminum desk lamp with CRI 97+ glare-free LED diffuser, stepless dimming, and 2700K–5000K color temperature dial.",
+    "price": 189,
+    "stock": 21,
+    "category": "home-living",
+    "subCategory": "lighting",
+    "brand": "Lumina",
+    "images": [
+      "/images/products/lumina-arc-lamp.svg"
+    ],
+    "variants": [
+      "Brushed Silver",
+      "Matte Black"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "Kettler Gooseneck Pour-Over Kettle",
+    "description": "Precision PID temperature-controlled 0.9L stainless steel electric kettle with built-in brew stopwatch and ergonomic counterbalanced handle.",
+    "price": 135,
+    "stock": 30,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "Kettler",
+    "images": [
+      "/images/products/kettler-pour-over.svg"
+    ],
+    "variants": [
+      "Matte Black / Walnut",
+      "Warm White / Maple"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "Terra Ceramic Espresso Set",
+    "description": "Set of four stoneware espresso cups and saucers glazed by hand in small batches, dishwasher safe with heat-retaining thick walls.",
+    "price": 64,
+    "stock": 38,
+    "category": "home-living",
+    "subCategory": "kitchen",
+    "brand": "TerraCraft",
+    "images": [
+      "/images/products/terra-espresso-set.svg"
+    ],
+    "variants": [
+      "Speckled Sand",
+      "Deep Basalt"
+    ],
+    "isFeatured": false
+  },
+  {
+    "name": "CoreFlex Adjustable Dumbbell Pair",
+    "description": "Space-saving quick-dial adjustable dumbbells spanning 5 to 52.5 lbs per hand in 2.5 lb increments with anti-roll cradle trays.",
+    "price": 349,
+    "stock": 5,
+    "category": "sports-outdoors",
+    "subCategory": "fitness",
+    "brand": "CoreFlex",
+    "images": [
+      "/images/products/coreflex-dumbbells.jpg"
+    ],
+    "variants": [
+      "5–52.5 lbs Pair"
+    ],
+    "isFeatured": true
+  },
+  {
+    "name": "AeroCork Alignment Yoga Mat",
+    "description": "5mm natural Portuguese cork top layer bonded to tree rubber base with laser-etched alignment lines and superior wet-grip traction.",
+    "price": 88,
+    "stock": 40,
+    "category": "sports-outdoors",
+    "subCategory": "fitness",
+    "brand": "CoreFlex",
+    "images": [
+      "/images/products/aerocork-yoga-mat.jpg"
+    ],
+    "variants": [
+      "Natural Cork / Charcoal",
+      "Natural Cork / Forest"
+    ],
+    "isFeatured": false
+  }
+]

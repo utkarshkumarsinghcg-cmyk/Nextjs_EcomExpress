@@ -1,0 +1,15 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" fill="#F1F5F9" />
+  <ellipse cx="290" cy="485" rx="125" ry="20" fill="#CBD5E1" opacity="0.65" />
+  <ellipse cx="515" cy="485" rx="125" ry="20" fill="#CBD5E1" opacity="0.65" />
+  <ellipse cx="290" cy="465" rx="115" ry="22" fill="#E2D9CE" stroke="#C7B9A7" stroke-width="3" />
+  <path d="M225 355H355L340 445C337 460 322 470 290 470C258 470 243 460 240 445L225 355Z" fill="#EFE8DF" stroke="#C7B9A7" stroke-width="3" />
+  <ellipse cx="290" cy="355" rx="65" ry="14" fill="#D6C9B8" />
+  <ellipse cx="290" cy="357" rx="52" ry="10" fill="#451A03" />
+  <path d="M352 375H375C388 375 395 385 395 398C395 412 385 422 372 422H344" stroke="#E2D9CE" stroke-width="11" stroke-linecap="round" />
+  <ellipse cx="515" cy="465" rx="115" ry="22" fill="#E2D9CE" stroke="#C7B9A7" stroke-width="3" />
+  <path d="M450 355H580L565 445C562 460 547 470 515 470C483 470 468 460 465 445L450 355Z" fill="#EFE8DF" stroke="#C7B9A7" stroke-width="3" />
+  <ellipse cx="515" cy="355" rx="65" ry="14" fill="#D6C9B8" />
+  <ellipse cx="515" cy="357" rx="52" ry="10" fill="#451A03" />
+  <path d="M577 375H600C613 375 620 385 620 398C620 412 610 422 597 422H569" stroke="#E2D9CE" stroke-width="11" stroke-linecap="round" />
+</svg>

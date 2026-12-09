@@ -1,0 +1,13 @@
+<svg width="800" height="640" viewBox="0 0 800 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="640" fill="#F1F5F9" />
+  <ellipse cx="470" cy="540" rx="165" ry="22" fill="#CBD5E1" opacity="0.65" />
+  <path d="M225 235C295 235 355 280 355 320H185C185 280 205 235 225 235Z" fill="#E2E8F0" opacity="0.7" />
+  <rect x="385" y="512" width="170" height="24" rx="12" fill="#475569" />
+  <rect x="415" y="504" width="110" height="10" rx="5" fill="#64748B" />
+  <line x1="470" y1="504" x2="545" y2="300" stroke="#64748B" stroke-width="14" stroke-linecap="round" />
+  <circle cx="545" cy="300" r="14" fill="#334155" />
+  <line x1="545" y1="300" x2="320" y2="175" stroke="#94A3B8" stroke-width="12" stroke-linecap="round" />
+  <circle cx="320" cy="175" r="11" fill="#334155" />
+  <path d="M320 175L235 210L340 250L320 175Z" fill="#475569" />
+  <ellipse cx="284" cy="232" rx="58" ry="12" transform="rotate(20 284 232)" fill="#FEF08A" />
+</svg>
